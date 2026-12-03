@@ -10,7 +10,7 @@ Live Demo: https://crypto-hunter.netlify.app/
 - Chart JS
 
 ## Developed by
-❤️ Developed by **Khizer Bashir**
+❤️ Developed by **Isbah Mehmood**
 
 ## License
 MIT License
